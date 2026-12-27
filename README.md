@@ -24,31 +24,19 @@ I enjoy combining problem-solving, software development, data analytics, and mac
 
 ### Programming Languages
 
-
-
-\
-
+`Python` `C` `C++` `JavaScript`
 
 ### Web Development
 
-
-\
-
+`HTML5` `CSS3` `Flask`
 
 ### Data Science & Machine Learning
 
-
-
-\
-
+`NumPy` `Pandas` `Matplotlib` `Scikit-learn`
 
 ### Tools & Technologies
 
-
-
-
-\
-
+`Git` `GitHub` `MySQL` `Power BI` `VS Code`
 
 ---
 
@@ -106,35 +94,28 @@ A project focused on semantic HTML5 structure, reusable accessible components, a
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=shruti-mondal-2005&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=shruti-mondal-2005\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shruti-mondal-2005&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=shruti-mondal-2005\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Most Used Languages" />
-
-\</div>
+| Activity | Explore |
+|---|---|
+| My Repositories | [View Repositories](https://github.com/shruti-mondal-2005?tab=repositories) |
+| My Contributions | [View Profile](https://github.com/shruti-mondal-2005) |
+| My Stars | [View Stars](https://github.com/shruti-mondal-2005?tab=stars) |
+| My Projects | [Explore Projects](https://github.com/shruti-mondal-2005) |
 
 ---
 
 ## 🔥 Contribution Activity
 
-\<div align="center">
+Explore my coding journey, project development, and contributions through my GitHub profile.
 
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=shruti-mondal-2005&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=shruti-mondal-2005\&theme=tokyo-night\&hide_border=true)" alt="GitHub Contribution Activity" />
-
-\</div>
+[![GitHub Profile](https://img.shields.io/badge/Visit-GitHub_Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shruti-mondal-2005)
 
 ---
 
 ## 🌐 Connect With Me
 
-\<div align="center">
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shruti-mondal-2005)
 
-\<a href="[https://github.com/shruti-mondal-2005](https://github.com/shruti-mondal-2005)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
-
-\<a href="[https://www.linkedin.com/in/shruti-mondal-1a4074344/](https://www.linkedin.com/in/shruti-mondal-1a4074344/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
-
-\</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shruti-mondal-1a4074344/)
 
 ---
 
@@ -153,10 +134,12 @@ A project focused on semantic HTML5 structure, reusable accessible components, a
 
 > Build with curiosity. Learn with consistency. Innovate with purpose.
 
-\<div align="center">
+---
+
+<div align="center">
 
 ### ⭐ Building | Learning | Innovating | Growing ⭐
 
-Thanks for visiting my GitHub profile!
+**Thanks for visiting my GitHub profile!**
 
-\</div>
+</div>
